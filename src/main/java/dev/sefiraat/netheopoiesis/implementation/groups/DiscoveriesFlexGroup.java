@@ -6,7 +6,7 @@ import dev.sefiraat.netheopoiesis.api.plant.breeding.BreedingPair;
 import dev.sefiraat.netheopoiesis.implementation.Groups;
 import dev.sefiraat.netheopoiesis.utils.StatisticUtils;
 import dev.sefiraat.netheopoiesis.utils.Theme;
-import io.github.bakedlibs.dough.items.CustomItemStack;
+import io.github.thebusybiscuit.slimefun4.libraries.dough.items.CustomItemStack;
 import io.github.thebusybiscuit.slimefun4.api.items.SlimefunItem;
 import io.github.thebusybiscuit.slimefun4.api.items.groups.FlexItemGroup;
 import io.github.thebusybiscuit.slimefun4.api.player.PlayerProfile;
@@ -60,22 +60,22 @@ public class DiscoveriesFlexGroup extends FlexItemGroup {
     private static final int PURIFICATION_AMOUNT_SLOT = 38;
     private static final int[] HELD_SLOTS = new int[]{39, 40, 41, 42, 43};
 
-    private static final ItemStack MOTHER_INFO = new CustomItemStack(
+    private static final ItemStack MOTHER_INFO = CustomItemStack.create(
         Material.LIGHT_BLUE_STAINED_GLASS_PANE,
         Theme.PASSIVE + "'Mother' Seed"
     );
 
-    private static final ItemStack FATHER_INFO = new CustomItemStack(
+    private static final ItemStack FATHER_INFO = CustomItemStack.create(
         Material.LIGHT_BLUE_STAINED_GLASS_PANE,
         Theme.PASSIVE + "'Father' Seed"
     );
 
-    private static final ItemStack CHILD_INFO = new CustomItemStack(
+    private static final ItemStack CHILD_INFO = CustomItemStack.create(
         Material.LIGHT_BLUE_STAINED_GLASS_PANE,
         Theme.PASSIVE + "'Child' Seed"
     );
 
-    private static final ItemStack HELD_SLOT = new CustomItemStack(
+    private static final ItemStack HELD_SLOT = CustomItemStack.create(
         Material.BLACK_STAINED_GLASS_PANE,
         " "
     );
@@ -283,7 +283,7 @@ public class DiscoveriesFlexGroup extends FlexItemGroup {
 
     @Nonnull
     public static ItemStack getGrowthRate(@Nonnull NetherSeed seed) {
-        return new CustomItemStack(
+        return CustomItemStack.create(
             Material.WHEAT_SEEDS,
             Theme.CLICK_INFO.asTitle("Growth Rate", FORMAT.format(seed.getGrowthRate()))
         );
@@ -291,7 +291,7 @@ public class DiscoveriesFlexGroup extends FlexItemGroup {
 
     @Nonnull
     public static ItemStack getPurificationValue(@Nonnull NetherSeed seed) {
-        return new CustomItemStack(
+        return CustomItemStack.create(
             Material.NETHERRACK,
             Theme.CLICK_INFO.asTitle("Purification Value", seed.getPurificationValue())
         );

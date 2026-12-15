@@ -24,8 +24,7 @@ import dev.sefiraat.netheopoiesis.utils.Skulls;
 import dev.sefiraat.netheopoiesis.utils.StatisticUtils;
 import dev.sefiraat.netheopoiesis.utils.Theme;
 import dev.sefiraat.netheopoiesis.utils.WorldUtils;
-import io.github.bakedlibs.dough.items.CustomItemStack;
-import io.github.bakedlibs.dough.skins.PlayerHead;
+import io.github.thebusybiscuit.slimefun4.libraries.dough.items.CustomItemStack;
 import io.github.thebusybiscuit.slimefun4.api.SlimefunAddon;
 import io.github.thebusybiscuit.slimefun4.api.events.PlayerRightClickEvent;
 import io.github.thebusybiscuit.slimefun4.api.items.SlimefunItem;
@@ -220,7 +219,7 @@ public abstract class NetherSeed extends SlimefunItem implements NetherPlant, Se
     @ParametersAreNonnullByDefault
     private void trySetChildSeed(Location motherLocation, Block cloneBlock, NetherSeed childSeed) {
         cloneBlock.setType(Material.PLAYER_HEAD);
-        PlayerHead.setSkin(cloneBlock, childSeed.getGrowthStages().get(0).getPlayerSkin(), false);
+        childSeed.getGrowthStages().get(0).applyTo(cloneBlock);
         PaperLib.getBlockState(cloneBlock, false).getState().update(true, false);
         BlockStorage.store(cloneBlock, childSeed.getId());
         BlockStorage.addBlockInfo(cloneBlock, Keys.SEED_GROWTH_STAGE, "0");
@@ -291,7 +290,7 @@ public abstract class NetherSeed extends SlimefunItem implements NetherPlant, Se
     public void updateGrowthStage(@Nonnull Block block, int growthStage) {
         if (block.getType() == Material.PLAYER_HEAD || block.getType() == Material.PLAYER_WALL_HEAD) {
             final Skulls nextTexture = getGrowthStages().get(growthStage - 1);
-            PlayerHead.setSkin(block, nextTexture.getPlayerSkin(), false);
+            nextTexture.applyTo(block);
             PaperLib.getBlockState(block, false).getState().update(true, false);
             BlockStorage.addBlockInfo(block, Keys.SEED_GROWTH_STAGE, String.valueOf(growthStage));
             growthDisplay(block.getLocation());
@@ -344,7 +343,7 @@ public abstract class NetherSeed extends SlimefunItem implements NetherPlant, Se
         if (this.getItem().getItemMeta().hasLore()) {
             lore = this.getItem().getItemMeta().getLore().toArray(lore);
         }
-        this.displayPlant = new CustomItemStack(
+        this.displayPlant = CustomItemStack.create(
             this.description.getFullyGrownPlant(),
             this.getItemName(),
             lore
@@ -453,7 +452,7 @@ public abstract class NetherSeed extends SlimefunItem implements NetherPlant, Se
             Theme.CLICK_INFO.asTitle("Bitter", this.flavourProfile.getBitter()),
             Theme.CLICK_INFO.asTitle("Umami", this.flavourProfile.getUmami())
         );
-        this.crushingDrop = stack;
+        this.crushingDrop = stack.item();
 
         final Paste paste = new Paste(
             Groups.PASTES,
@@ -517,6 +516,6 @@ public abstract class NetherSeed extends SlimefunItem implements NetherPlant, Se
     }
 
     private void breedSuccess(@Nonnull Location location) {
-        ParticleUtils.randomSpread(WorldUtils.centre(location), Particle.SLIME, 0.5, 4);
+        ParticleUtils.randomSpread(WorldUtils.centre(location), Particle.ITEM_SLIME, 0.5, 4);
     }
 }

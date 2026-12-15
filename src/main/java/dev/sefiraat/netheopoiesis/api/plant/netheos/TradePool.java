@@ -72,15 +72,15 @@ public class TradePool {
 
     public static final TradePool CITRUS = new TradePool()
         .addTrade(new ItemStack(Material.YELLOW_WOOL, 10), 0)
-        .addTrade(SlimefunItems.MAGIC_LUMP_1, 0)
-        .addTrade(SlimefunItems.ENDER_LUMP_1, 0)
+        .addTrade(SlimefunItems.MAGIC_LUMP_1.item(), 0)
+        .addTrade(SlimefunItems.ENDER_LUMP_1.item(), 0)
         .addTrade(new ItemStack(Material.COPPER_ORE, 5), 0)
         .addTrade(new ItemStack(Material.YELLOW_STAINED_GLASS, 20), 20)
         .addTrade(new ItemStack(Material.YELLOW_STAINED_GLASS, 64), 40);
 
     public static final TradePool BAD = new TradePool()
         .addTrade(new ItemStack(Material.DIRT, 10), 0)
-        .addTrade(SlimefunItems.FERTILIZER, 0)
+        .addTrade(SlimefunItems.FERTILIZER.item(), 0)
         .addTrade(new ItemStack(Material.COARSE_DIRT, 5), 0)
         .addTrade(new ItemStack(Material.COAL_ORE, 5), 0)
         .addTrade(new ItemStack(Material.BOOKSHELF, 5), 20)
@@ -88,7 +88,7 @@ public class TradePool {
 
     public static final TradePool SALTED_CARAMEL = new TradePool()
         .addTrade(new ItemStack(Material.STONE_BRICKS, 10), 0)
-        .addTrade(SlimefunItems.GOLD_4K, 0)
+        .addTrade(SlimefunItems.GOLD_4K.item(), 0)
         .addTrade(new ItemStack(Material.PODZOL, 5), 0)
         .addTrade(new ItemStack(Material.BUBBLE_CORAL, 5), 0)
         .addTrade(new ItemStack(Material.BUBBLE_CORAL_BLOCK, 20), 20)
@@ -96,7 +96,7 @@ public class TradePool {
 
     public static final TradePool COCOA = new TradePool()
         .addTrade(new ItemStack(Material.COCOA_BEANS, 10), 0)
-        .addTrade(SlimefunItems.COPPER_INGOT, 0)
+        .addTrade(SlimefunItems.COPPER_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.AMETHYST_SHARD, 5), 0)
         .addTrade(new ItemStack(Material.BRAIN_CORAL, 5), 0)
         .addTrade(new ItemStack(Material.BRAIN_CORAL_FAN, 5), 0)
@@ -105,7 +105,7 @@ public class TradePool {
 
     public static final TradePool TOMATO = new TradePool()
         .addTrade(new ItemStack(Material.CARROT, 10), 0)
-        .addTrade(SlimefunItems.BILLON_INGOT, 0)
+        .addTrade(SlimefunItems.BILLON_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.AMETHYST_SHARD, 5), 0)
         .addTrade(new ItemStack(Material.FIRE_CORAL, 5), 0)
         .addTrade(new ItemStack(Material.FIRE_CORAL_BLOCK, 20), 20)
@@ -113,7 +113,7 @@ public class TradePool {
 
     public static final TradePool BERRY = new TradePool()
         .addTrade(new ItemStack(Material.WHEAT, 10), 0)
-        .addTrade(SlimefunItems.ALUMINUM_BRASS_INGOT, 0)
+        .addTrade(SlimefunItems.ALUMINUM_BRASS_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.KELP, 5), 0)
         .addTrade(new ItemStack(Material.TUBE_CORAL, 5), 0)
         .addTrade(new ItemStack(Material.TUBE_CORAL_FAN, 5), 0)
@@ -122,7 +122,7 @@ public class TradePool {
 
     public static final TradePool TERIYAKI = new TradePool()
         .addTrade(new ItemStack(Material.PURPLE_WOOL, 10), 0)
-        .addTrade(SlimefunItems.BRASS_INGOT, 0)
+        .addTrade(SlimefunItems.BRASS_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.REDSTONE_LAMP, 5), 0)
         .addTrade(new ItemStack(Material.CACTUS, 5), 0)
         .addTrade(new ItemStack(Material.SPECTRAL_ARROW, 15), 0)
@@ -131,7 +131,7 @@ public class TradePool {
 
     public static final TradePool SOY = new TradePool()
         .addTrade(new ItemStack(Material.BLACK_WOOL, 10), 0)
-        .addTrade(SlimefunItems.COBALT_INGOT, 0)
+        .addTrade(SlimefunItems.COBALT_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.REPEATER, 5), 0)
         .addTrade(new ItemStack(Material.COMPARATOR, 5), 0)
         .addTrade(new ItemStack(Material.SNOWBALL, 15), 0)
@@ -140,7 +140,7 @@ public class TradePool {
 
     public static final TradePool TART = new TradePool()
         .addTrade(new ItemStack(Material.CYAN_WOOL, 10), 0)
-        .addTrade(SlimefunItems.STEEL_INGOT, 0)
+        .addTrade(SlimefunItems.STEEL_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.HONEYCOMB, 5), 0)
         .addTrade(new ItemStack(Material.SHULKER_SHELL, 2), 0)
         .addTrade(new ItemStack(Material.SNOWBALL, 15), 0)
@@ -149,7 +149,7 @@ public class TradePool {
 
     public static final TradePool GROSS = new TradePool()
         .addTrade(new ItemStack(Material.BROWN_WOOL, 10), 0)
-        .addTrade(SlimefunItems.TINY_URANIUM, 0)
+        .addTrade(SlimefunItems.TINY_URANIUM.item(), 0)
         .addTrade(new ItemStack(Material.DEEPSLATE_BRICKS, 5), 0)
         .addTrade(new ItemStack(Material.SEA_PICKLE, 5), 0)
         .addTrade(new ItemStack(Material.SPONGE, 2), 0)
@@ -158,7 +158,7 @@ public class TradePool {
 
     public static final TradePool SPOILT = new TradePool()
         .addTrade(new ItemStack(Material.GREEN_WOOL, 10), 0)
-        .addTrade(SlimefunItems.DURALUMIN_INGOT, 0)
+        .addTrade(SlimefunItems.DURALUMIN_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.REDSTONE_ORE, 5), 0)
         .addTrade(new ItemStack(Material.MILK_BUCKET), 0)
         .addTrade(new ItemStack(Material.GOLD_BLOCK, 1), 0)
@@ -167,7 +167,7 @@ public class TradePool {
 
     public static final TradePool BONITO = new TradePool()
         .addTrade(new ItemStack(Material.MAGENTA_WOOL, 10), 0)
-        .addTrade(SlimefunItems.DURALUMIN_INGOT, 0)
+        .addTrade(SlimefunItems.DURALUMIN_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.TROPICAL_FISH_BUCKET), 0)
         .addTrade(new ItemStack(Material.SALMON_BUCKET), 0)
         .addTrade(new ItemStack(Material.AXOLOTL_BUCKET), 10)
@@ -176,7 +176,7 @@ public class TradePool {
 
     public static final TradePool SEAWEED = new TradePool()
         .addTrade(new ItemStack(Material.WHITE_WOOL, 10), 0)
-        .addTrade(SlimefunItems.HARDENED_METAL_INGOT, 0)
+        .addTrade(SlimefunItems.HARDENED_METAL_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.POPPED_CHORUS_FRUIT, 5), 0)
         .addTrade(new ItemStack(Material.POPPY, 20), 0)
         .addTrade(new ItemStack(Material.CORNFLOWER, 20), 10)
@@ -185,7 +185,7 @@ public class TradePool {
 
     public static final TradePool ASTRINGENT = new TradePool()
         .addTrade(new ItemStack(Material.LIGHT_BLUE_WOOL, 10), 0)
-        .addTrade(SlimefunItems.NICKEL_INGOT, 0)
+        .addTrade(SlimefunItems.NICKEL_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.CHORUS_FRUIT, 5), 0)
         .addTrade(new ItemStack(Material.DANDELION, 20), 0)
         .addTrade(new ItemStack(Material.ALLIUM, 20), 10)
@@ -194,7 +194,7 @@ public class TradePool {
 
     public static final TradePool TASTY = new TradePool()
         .addTrade(new ItemStack(Material.LIGHT_GRAY_WOOL, 10), 0)
-        .addTrade(SlimefunItems.SOLAR_GENERATOR, 0)
+        .addTrade(SlimefunItems.SOLAR_GENERATOR.item(), 0)
         .addTrade(new ItemStack(Material.END_ROD, 5), 0)
         .addTrade(new ItemStack(Material.BLUE_ORCHID, 20), 0)
         .addTrade(new ItemStack(Material.AZURE_BLUET, 20), 10)
@@ -203,7 +203,7 @@ public class TradePool {
 
     public static final TradePool GREEN_TEA = new TradePool()
         .addTrade(new ItemStack(Material.GRAY_WOOL, 10), 0)
-        .addTrade(SlimefunItems.BLANK_RUNE, 0)
+        .addTrade(SlimefunItems.BLANK_RUNE.item(), 0)
         .addTrade(new ItemStack(Material.LEAD, 5), 0)
         .addTrade(new ItemStack(Material.ORANGE_TULIP, 20), 0)
         .addTrade(new ItemStack(Material.WHITE_TULIP, 20), 10)
@@ -212,7 +212,7 @@ public class TradePool {
 
     public static final TradePool BROTHY = new TradePool()
         .addTrade(new ItemStack(Material.ORANGE_WOOL, 10), 0)
-        .addTrade(SlimefunItems.DUCT_TAPE, 0)
+        .addTrade(SlimefunItems.DUCT_TAPE.item(), 0)
         .addTrade(new ItemStack(Material.LIGHTNING_ROD, 5), 0)
         .addTrade(new ItemStack(Material.OXEYE_DAISY, 20), 0)
         .addTrade(new ItemStack(Material.LILY_OF_THE_VALLEY, 20), 10)
@@ -221,7 +221,7 @@ public class TradePool {
 
     public static final TradePool VEGEMITE = new TradePool()
         .addTrade(new ItemStack(Material.MOSS_BLOCK, 10), 0)
-        .addTrade(SlimefunItems.ELECTRIC_MOTOR, 0)
+        .addTrade(SlimefunItems.ELECTRIC_MOTOR.item(), 0)
         .addTrade(new ItemStack(Material.SHROOMLIGHT, 5), 0)
         .addTrade(new ItemStack(Material.RED_TULIP, 20), 0)
         .addTrade(new ItemStack(Material.PINK_TULIP, 20), 10)
@@ -230,7 +230,7 @@ public class TradePool {
 
     public static final TradePool SALTY = new TradePool()
         .addTrade(new ItemStack(Material.MOSS_CARPET, 10), 0)
-        .addTrade(SlimefunItems.ELECTRO_MAGNET, 0)
+        .addTrade(SlimefunItems.ELECTRO_MAGNET.item(), 0)
         .addTrade(new ItemStack(Material.VINE, 5), 0)
         .addTrade(new ItemStack(Material.BROWN_MUSHROOM, 10), 0)
         .addTrade(new ItemStack(Material.RED_MUSHROOM, 10), 10)
@@ -255,16 +255,16 @@ public class TradePool {
 
     public static final TradePool ANCHOVY = new TradePool()
         .addTrade(new ItemStack(Material.AZALEA, 5), 0)
-        .addTrade(SlimefunItems.GILDED_IRON, 0)
+        .addTrade(SlimefunItems.GILDED_IRON.item(), 0)
         .addTrade(new ItemStack(Material.CALCITE, 15), 0)
-        .addTrade(new ItemStack(Material.CAVE_VINES, 10), 0)
+        .addTrade(new ItemStack(Material.GLOW_BERRIES, 10), 0)
         .addTrade(new ItemStack(Material.GLOW_BERRIES, 10), 10)
         .addTrade(new ItemStack(Material.SAND, 20), 20)
         .addTrade(new ItemStack(Material.NAUTILUS_SHELL), 40);
 
     public static final TradePool GRIM = new TradePool()
         .addTrade(new ItemStack(Material.DRIPSTONE_BLOCK, 5), 0)
-        .addTrade(SlimefunItems.CORINTHIAN_BRONZE_INGOT, 0)
+        .addTrade(SlimefunItems.CORINTHIAN_BRONZE_INGOT.item(), 0)
         .addTrade(new ItemStack(Material.BIG_DRIPLEAF, 5), 0)
         .addTrade(new ItemStack(Material.POINTED_DRIPSTONE, 10), 0)
         .addTrade(new ItemStack(Material.HANGING_ROOTS, 10), 10)
@@ -282,7 +282,7 @@ public class TradePool {
 
     public static final TradePool FISHY = new TradePool()
         .addTrade(new ItemStack(Material.FISHING_ROD, 5), 0)
-        .addTrade(SlimefunItems.FISH_JERKY, 0);
+        .addTrade(SlimefunItems.FISH_JERKY.item(), 0);
 
     public static final TradePool CRUCIFEROUS = new TradePool()
         .addTrade(new ItemStack(Material.ACACIA_SAPLING, 5), 0)
@@ -295,7 +295,7 @@ public class TradePool {
 
     public static final TradePool HEALTHY = new TradePool()
         .addTrade(new ItemStack(Material.APPLE, 5), 0)
-        .addTrade(SlimefunItems.BANDAGE, 0)
+        .addTrade(SlimefunItems.BANDAGE.item(), 0)
         .addTrade(new ItemStack(Material.GOLDEN_CARROT, 20), 20)
         .addTrade(new ItemStack(Material.GOLDEN_APPLE), 60);
 
@@ -307,7 +307,7 @@ public class TradePool {
 
     public static final TradePool SAVOURY = new TradePool()
         .addTrade(new ItemStack(Material.COOKED_BEEF, 10), 0)
-        .addTrade(SlimefunItems.MONSTER_JERKY, 0)
+        .addTrade(SlimefunItems.MONSTER_JERKY.item(), 0)
         .addTrade(new ItemStack(Material.COOKED_CHICKEN, 10), 0)
         .addTrade(new ItemStack(Material.COOKED_MUTTON, 10), 0)
         .addTrade(new ItemStack(Material.COOKED_PORKCHOP, 10), 0)

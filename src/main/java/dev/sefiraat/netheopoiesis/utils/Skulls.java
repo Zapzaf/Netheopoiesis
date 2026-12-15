@@ -1,10 +1,12 @@
 package dev.sefiraat.netheopoiesis.utils;
 
-import io.github.bakedlibs.dough.skins.PlayerHead;
-import io.github.bakedlibs.dough.skins.PlayerSkin;
+import io.github.thebusybiscuit.slimefun4.utils.compatibility.VersionedPlayerHead;
+import org.bukkit.block.Block;
 import org.bukkit.inventory.ItemStack;
 
 import javax.annotation.Nonnull;
+import java.nio.charset.StandardCharsets;
+import java.util.Base64;
 
 /**
  * Stores the hashes for the skulls used in the addon with Methods for generating ItemStacks/Skins
@@ -348,14 +350,21 @@ public enum Skulls {
         return hash;
     }
 
+    /**
+     * dough's PlayerHead/PlayerSkin subclass Mojang's GameProfile, which is final on Minecraft 26.x and
+     * crashes there; Slimefun's VersionedPlayerHead uses the Bukkit profile API instead.
+     */
     @Nonnull
     public ItemStack getPlayerHead() {
-        return PlayerHead.getItemStack(PlayerSkin.fromHashCode(hash));
+        final String json = "{\"textures\":{\"SKIN\":{\"url\":\"http://textures.minecraft.net/texture/" + hash + "\"}}}";
+        return VersionedPlayerHead.getItemStack(Base64.getEncoder().encodeToString(json.getBytes(StandardCharsets.UTF_8)));
     }
 
-    @Nonnull
-    public PlayerSkin getPlayerSkin() {
-        return PlayerSkin.fromHashCode(hash);
+    /**
+     * Applies this skull's texture to a placed player head.
+     */
+    public void applyTo(@Nonnull Block block) {
+        VersionedPlayerHead.setSkinFromHash(block, hash, false);
     }
 
     @Nonnull

@@ -173,7 +173,7 @@ public final class RecipeTypes {
      */
     @Nonnull
     public static ItemStack[] createTradingRecipe(@Nonnull ItemStack itemStack, @Nonnull NetheoBalls ball, int minFlavour) {
-        final ItemStack flavourStack = new CustomItemStack(
+        final ItemStack flavourStack = CustomItemStack.create(
             Material.MELON_SEEDS,
             Theme.MAIN.apply("Required Flavour"),
             Theme.CLICK_INFO.asTitle("Netheoball Type", ball.getSlimefunItemStack().getDisplayName()),

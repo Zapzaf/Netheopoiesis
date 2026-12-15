@@ -148,7 +148,7 @@ public final class Items {
             Stacks.ADDON_JAM,
             RecipeType.ORE_CRUSHER,
             new ItemStack[]{
-                Stacks.ADDON_BERRY
+                Stacks.ADDON_BERRY.item()
             }
         ).register(addon);
 
@@ -157,7 +157,7 @@ public final class Items {
             Stacks.HARMONISED_CRYSTAL_FIRE,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.HARMONISED_CRYSTAL_FIRE,
+                Stacks.HARMONISED_CRYSTAL_FIRE.item(),
                 NetheoBalls.BAD,
                 20
             )
@@ -168,7 +168,7 @@ public final class Items {
             Stacks.HARMONISED_CRYSTAL_WATER,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.HARMONISED_CRYSTAL_WATER,
+                Stacks.HARMONISED_CRYSTAL_WATER.item(),
                 NetheoBalls.ANCHOVY,
                 20
             )
@@ -179,7 +179,7 @@ public final class Items {
             Stacks.HARMONISED_CRYSTAL_EARTH,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.HARMONISED_CRYSTAL_EARTH,
+                Stacks.HARMONISED_CRYSTAL_EARTH.item(),
                 NetheoBalls.BERRY,
                 20
             )
@@ -190,7 +190,7 @@ public final class Items {
             Stacks.HARMONISED_CRYSTAL_AIR,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.HARMONISED_CRYSTAL_AIR,
+                Stacks.HARMONISED_CRYSTAL_AIR.item(),
                 NetheoBalls.ASTRINGENT,
                 20
             )
@@ -201,7 +201,7 @@ public final class Items {
             Stacks.DISCORDANT_CRYSTAL_FIRE,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.DISCORDANT_CRYSTAL_FIRE,
+                Stacks.DISCORDANT_CRYSTAL_FIRE.item(),
                 NetheoBalls.BITTERSWEET,
                 20
             )
@@ -212,7 +212,7 @@ public final class Items {
             Stacks.DISCORDANT_CRYSTAL_WATER,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.DISCORDANT_CRYSTAL_WATER,
+                Stacks.DISCORDANT_CRYSTAL_WATER.item(),
                 NetheoBalls.BONITO,
                 20
             )
@@ -223,7 +223,7 @@ public final class Items {
             Stacks.DISCORDANT_CRYSTAL_EARTH,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.DISCORDANT_CRYSTAL_EARTH,
+                Stacks.DISCORDANT_CRYSTAL_EARTH.item(),
                 NetheoBalls.BROTHY,
                 20
             )
@@ -234,7 +234,7 @@ public final class Items {
             Stacks.DISCORDANT_CRYSTAL_AIR,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.DISCORDANT_CRYSTAL_AIR,
+                Stacks.DISCORDANT_CRYSTAL_AIR.item(),
                 NetheoBalls.CANDY,
                 20
             )
@@ -245,7 +245,7 @@ public final class Items {
             Stacks.DISSONANT_CRYSTAL_FIRE,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.DISSONANT_CRYSTAL_FIRE,
+                Stacks.DISSONANT_CRYSTAL_FIRE.item(),
                 NetheoBalls.BITTERSWEET,
                 20
             )
@@ -256,7 +256,7 @@ public final class Items {
             Stacks.DISSONANT_CRYSTAL_WATER,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.DISSONANT_CRYSTAL_WATER,
+                Stacks.DISSONANT_CRYSTAL_WATER.item(),
                 NetheoBalls.BONITO,
                 20
             )
@@ -267,7 +267,7 @@ public final class Items {
             Stacks.DISSONANT_CRYSTAL_EARTH,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.DISSONANT_CRYSTAL_EARTH,
+                Stacks.DISSONANT_CRYSTAL_EARTH.item(),
                 NetheoBalls.BROTHY,
                 20
             )
@@ -278,7 +278,7 @@ public final class Items {
             Stacks.DISSONANT_CRYSTAL_AIR,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.DISSONANT_CRYSTAL_AIR,
+                Stacks.DISSONANT_CRYSTAL_AIR.item(),
                 NetheoBalls.CANDY,
                 20
             )
@@ -289,9 +289,9 @@ public final class Items {
             Stacks.ELEMENTAL_CRYSTAL,
             RecipeType.MAGIC_WORKBENCH,
             new ItemStack[]{
-                null, Stacks.HARMONISED_CRYSTAL_FIRE, null,
-                Stacks.HARMONISED_CRYSTAL_WATER, new ItemStack(Material.NETHER_STAR), Stacks.HARMONISED_CRYSTAL_EARTH,
-                null, Stacks.HARMONISED_CRYSTAL_AIR, null
+                null, Stacks.HARMONISED_CRYSTAL_FIRE.item(), null,
+                Stacks.HARMONISED_CRYSTAL_WATER.item(), new ItemStack(Material.NETHER_STAR), Stacks.HARMONISED_CRYSTAL_EARTH.item(),
+                null, Stacks.HARMONISED_CRYSTAL_AIR.item(), null
             }
         ).register(addon);
         
@@ -300,9 +300,9 @@ public final class Items {
             Stacks.VACUUM_CRYSTAL,
             RecipeType.MAGIC_WORKBENCH,
             new ItemStack[]{
-                null, Stacks.DISCORDANT_CRYSTAL_FIRE, null,
-                Stacks.DISCORDANT_CRYSTAL_WATER, Stacks.ELEMENTAL_CRYSTAL, Stacks.DISCORDANT_CRYSTAL_EARTH,
-                null, Stacks.DISCORDANT_CRYSTAL_AIR, null
+                null, Stacks.DISCORDANT_CRYSTAL_FIRE.item(), null,
+                Stacks.DISCORDANT_CRYSTAL_WATER.item(), Stacks.ELEMENTAL_CRYSTAL.item(), Stacks.DISCORDANT_CRYSTAL_EARTH.item(),
+                null, Stacks.DISCORDANT_CRYSTAL_AIR.item(), null
             }
         ).register(addon);
         
@@ -311,9 +311,9 @@ public final class Items {
             Stacks.IRREGULAR_CRYSTAL,
             RecipeType.MAGIC_WORKBENCH,
             new ItemStack[]{
-                null, Stacks.DISSONANT_CRYSTAL_FIRE, null,
-                Stacks.DISSONANT_CRYSTAL_WATER, Stacks.VACUUM_CRYSTAL, Stacks.DISSONANT_CRYSTAL_EARTH,
-                null, Stacks.DISSONANT_CRYSTAL_AIR, null
+                null, Stacks.DISSONANT_CRYSTAL_FIRE.item(), null,
+                Stacks.DISSONANT_CRYSTAL_WATER.item(), Stacks.VACUUM_CRYSTAL.item(), Stacks.DISSONANT_CRYSTAL_EARTH.item(),
+                null, Stacks.DISSONANT_CRYSTAL_AIR.item(), null
             }
         ).register(addon);
 
@@ -322,7 +322,7 @@ public final class Items {
             Stacks.QUARTZ_BLANK,
             RecipeTypes.WANDERING_PIGLIN_TRADE,
             RecipeTypes.createTradingRecipe(
-                Stacks.QUARTZ_BLANK,
+                Stacks.QUARTZ_BLANK.item(),
                 NetheoBalls.CITRUS,
                 20
             )
@@ -361,9 +361,9 @@ public final class Items {
             Stacks.PURIFICATION_BAROMETER,
             RecipeType.ENHANCED_CRAFTING_TABLE,
             new ItemStack[]{
-                SlimefunItems.ZINC_INGOT, glass, SlimefunItems.ZINC_INGOT,
+                SlimefunItems.ZINC_INGOT.item(), glass, SlimefunItems.ZINC_INGOT.item(),
                 glass, redstone, glass,
-                SlimefunItems.ZINC_INGOT, glass, SlimefunItems.ZINC_INGOT,
+                SlimefunItems.ZINC_INGOT.item(), glass, SlimefunItems.ZINC_INGOT.item(),
             }
         ).register(addon);
 
@@ -372,9 +372,9 @@ public final class Items {
             Stacks.PURIFICATION_SCANNER,
             RecipeType.ENHANCED_CRAFTING_TABLE,
             new ItemStack[]{
-                SlimefunItems.BILLON_INGOT, glass, SlimefunItems.BILLON_INGOT,
-                glass, Stacks.PURIFICATION_BAROMETER, glass,
-                SlimefunItems.BILLON_INGOT, glass, SlimefunItems.BILLON_INGOT,
+                SlimefunItems.BILLON_INGOT.item(), glass, SlimefunItems.BILLON_INGOT.item(),
+                glass, Stacks.PURIFICATION_BAROMETER.item(), glass,
+                SlimefunItems.BILLON_INGOT.item(), glass, SlimefunItems.BILLON_INGOT.item(),
             }
         ).register(addon);
 
@@ -383,7 +383,7 @@ public final class Items {
             Stacks.CRUX_GATHERER,
             RecipeType.ENHANCED_CRAFTING_TABLE,
             new ItemStack[]{
-                SlimefunItems.REINFORCED_ALLOY_INGOT, SlimefunItems.REINFORCED_ALLOY_INGOT, SlimefunItems.REINFORCED_ALLOY_INGOT,
+                SlimefunItems.REINFORCED_ALLOY_INGOT.item(), SlimefunItems.REINFORCED_ALLOY_INGOT.item(), SlimefunItems.REINFORCED_ALLOY_INGOT.item(),
                 null, glass, null,
                 null, glass, null,
             }
@@ -395,8 +395,8 @@ public final class Items {
             RecipeType.ENHANCED_CRAFTING_TABLE,
             new ItemStack[]{
                 null, quartz, null,
-                quartz, Stacks.HARVESTING_TOOL, quartz,
-                Stacks.SAINTLY_SEED, glass, Stacks.SAINTLY_SEED,
+                quartz, Stacks.HARVESTING_TOOL.item(), quartz,
+                Stacks.SAINTLY_SEED.item(), glass, Stacks.SAINTLY_SEED.item(),
             },
             50
         ).register(addon);
@@ -407,7 +407,7 @@ public final class Items {
             RecipeType.ANCIENT_ALTAR,
             new ItemStack[]{
                 milkBucket, milkBucket, milkBucket,
-                Stacks.ADDON_JAM, Stacks.ADDON_JAM, Stacks.ADDON_JAM,
+                Stacks.ADDON_JAM.item(), Stacks.ADDON_JAM.item(), Stacks.ADDON_JAM.item(),
                 wheat, wheat, wheat,
             }
         ).register(addon);
@@ -418,7 +418,7 @@ public final class Items {
             RecipeType.ENHANCED_CRAFTING_TABLE,
             new ItemStack[] {
                 null, null, null,
-                null, Stacks.ELEMENTAL_CRYSTAL, null,
+                null, Stacks.ELEMENTAL_CRYSTAL.item(), null,
                 null, new ItemStack(Material.BEACON), null
             },
             0,
@@ -432,8 +432,8 @@ public final class Items {
             RecipeType.ENHANCED_CRAFTING_TABLE,
             new ItemStack[] {
                 null, null, null,
-                null, Stacks.ELEMENTAL_CRYSTAL, null,
-                null, Stacks.QUARTZ_BLANK, null
+                null, Stacks.ELEMENTAL_CRYSTAL.item(), null,
+                null, Stacks.QUARTZ_BLANK.item(), null
             },
             1,
             10,
@@ -446,8 +446,8 @@ public final class Items {
             RecipeType.ENHANCED_CRAFTING_TABLE,
             new ItemStack[] {
                 null, null, null,
-                null, Stacks.VACUUM_CRYSTAL, null,
-                null, Stacks.QUARTZ_BLANK, null
+                null, Stacks.VACUUM_CRYSTAL.item(), null,
+                null, Stacks.QUARTZ_BLANK.item(), null
             },
             2,
             15,
@@ -460,8 +460,8 @@ public final class Items {
             RecipeType.ENHANCED_CRAFTING_TABLE,
             new ItemStack[] {
                 null, null, null,
-                null, Stacks.IRREGULAR_CRYSTAL, null,
-                null, Stacks.QUARTZ_BLANK, null
+                null, Stacks.IRREGULAR_CRYSTAL.item(), null,
+                null, Stacks.QUARTZ_BLANK.item(), null
             },
             3,
             20,
@@ -473,9 +473,9 @@ public final class Items {
             Stacks.SEED_ANALYSER,
             RecipeType.ENHANCED_CRAFTING_TABLE,
             new ItemStack[]{
-                SlimefunItems.DAMASCUS_STEEL_INGOT, glass, SlimefunItems.DAMASCUS_STEEL_INGOT,
-                SlimefunItems.BRASS_INGOT, glass, SlimefunItems.BRASS_INGOT,
-                SlimefunItems.DAMASCUS_STEEL_INGOT, redstone, SlimefunItems.DAMASCUS_STEEL_INGOT,
+                SlimefunItems.DAMASCUS_STEEL_INGOT.item(), glass, SlimefunItems.DAMASCUS_STEEL_INGOT.item(),
+                SlimefunItems.BRASS_INGOT.item(), glass, SlimefunItems.BRASS_INGOT.item(),
+                SlimefunItems.DAMASCUS_STEEL_INGOT.item(), redstone, SlimefunItems.DAMASCUS_STEEL_INGOT.item(),
             },
             Set.of(
                 Analyser.AnalyserType.SEED
@@ -487,9 +487,9 @@ public final class Items {
             Stacks.SIPHON_ANALYSER,
             RecipeType.ENHANCED_CRAFTING_TABLE,
             new ItemStack[]{
-                SlimefunItems.REINFORCED_ALLOY_INGOT, glass, SlimefunItems.REINFORCED_ALLOY_INGOT,
-                SlimefunItems.BRASS_INGOT, Stacks.SEED_ANALYSER, SlimefunItems.BRASS_INGOT,
-                SlimefunItems.REINFORCED_ALLOY_INGOT, redstone, SlimefunItems.REINFORCED_ALLOY_INGOT,
+                SlimefunItems.REINFORCED_ALLOY_INGOT.item(), glass, SlimefunItems.REINFORCED_ALLOY_INGOT.item(),
+                SlimefunItems.BRASS_INGOT.item(), Stacks.SEED_ANALYSER.item(), SlimefunItems.BRASS_INGOT.item(),
+                SlimefunItems.REINFORCED_ALLOY_INGOT.item(), redstone, SlimefunItems.REINFORCED_ALLOY_INGOT.item(),
             },
             Set.of(
                 Analyser.AnalyserType.SIPHON
@@ -502,7 +502,7 @@ public final class Items {
 
         new PurificationSeed(
             Stacks.PURIFICATION_SEED,
-            RecipeTypes.createWorldDropRecipe(Stacks.PURIFICATION_SEED, new ItemStack(Material.SOUL_SOIL), 0.05)
+            RecipeTypes.createWorldDropRecipe(Stacks.PURIFICATION_SEED.item(), new ItemStack(Material.SOUL_SOIL), 0.05)
         )
             .setGrowth(new Growth(GrowthStages.VINEY_BLUE, Placements.NULL, 1, 0.30))
             .tryRegister(addon);
@@ -617,10 +617,10 @@ public final class Items {
             .tryRegister(addon);
 
         new DroppingSeed(Stacks.GRASS_SEED)
-            .addDrop(new ItemStack(Material.GRASS), 2)
+            .addDrop(new ItemStack(Material.SHORT_GRASS), 2)
             .addDrop(new ItemStack(Material.TALL_GRASS), 2)
             .addDrop(new ItemStack(Material.SEAGRASS), 1)
-            .addDrop(new ItemStack(Material.TALL_SEAGRASS), 1)
+            .addDrop(new ItemStack(Material.SEAGRASS), 1)
             .setTriggerChance(0.01)
             .setGrowth(new Growth(GrowthStages.VINEY_GREEN, Placements.ALL, 1, 0.09))
             .addBreedingPair(Stacks.SPINDLE_SEED.getItemId(), Stacks.STRINGY_SEED.getItemId(), 0.1, 0.2)
@@ -898,7 +898,7 @@ public final class Items {
             .tryRegister(addon);
 
         new HarvestableSeed(Stacks.ADDON_BERRY_SEED)
-            .setHarvestingResult(Stacks.ADDON_BERRY)
+            .setHarvestingResult(Stacks.ADDON_BERRY.item())
             .setGrowth(new Growth(GrowthStages.SPIKEY_RED, Placements.NETHER_DIRT_AND_UP, 10, 0.2))
             .addBreedingPair(Stacks.SAINTLY_SEED.getItemId(), Stacks.SAINTLY_SEED.getItemId(), 0.1, 0.15)
             .addFlavourProfile(16, 0, 0, 0, 0)

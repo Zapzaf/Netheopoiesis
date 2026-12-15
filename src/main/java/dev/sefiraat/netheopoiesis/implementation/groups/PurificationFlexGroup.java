@@ -4,7 +4,7 @@ import dev.sefiraat.netheopoiesis.Purification;
 import dev.sefiraat.netheopoiesis.implementation.Groups;
 import dev.sefiraat.netheopoiesis.utils.ItemStackUtils;
 import dev.sefiraat.netheopoiesis.utils.Theme;
-import io.github.bakedlibs.dough.items.CustomItemStack;
+import io.github.thebusybiscuit.slimefun4.libraries.dough.items.CustomItemStack;
 import io.github.thebusybiscuit.slimefun4.api.items.ItemGroup;
 import io.github.thebusybiscuit.slimefun4.api.items.groups.FlexItemGroup;
 import io.github.thebusybiscuit.slimefun4.api.player.PlayerProfile;
@@ -42,7 +42,7 @@ public class PurificationFlexGroup extends FlexItemGroup {
         45, 46, 47, 48, 49, 50, 51, 52, 53
     };
 
-    private static final ItemStack SLEEP_STACK = new CustomItemStack(
+    private static final ItemStack SLEEP_STACK = CustomItemStack.create(
         Material.BLACK_BED,
         Theme.MAIN + "Sleeping in the Nether",
         Theme.PASSIVE.apply("You can finally sleep in the"),
@@ -52,7 +52,7 @@ public class PurificationFlexGroup extends FlexItemGroup {
         Theme.CLICK_INFO.asTitle("Purification Required", Purification.SLEEP_IN_BED)
     );
 
-    private static final ItemStack WATER_STACK = new CustomItemStack(
+    private static final ItemStack WATER_STACK = CustomItemStack.create(
         Material.BUCKET,
         Theme.MAIN + "Water in the Nether",
         Theme.PASSIVE.apply("With a high enough purification"),
@@ -64,7 +64,7 @@ public class PurificationFlexGroup extends FlexItemGroup {
         Theme.CLICK_INFO.asTitle("Purification Required", Purification.PLACE_WATER)
     );
 
-    private static final ItemStack REGEN_STACK = new CustomItemStack(
+    private static final ItemStack REGEN_STACK = CustomItemStack.create(
         ItemStackUtils.enchantedItemStack(Material.APPLE),
         Theme.MAIN + "Regeneration Aura",
         Theme.PASSIVE.apply("With a high enough purification"),
@@ -77,7 +77,7 @@ public class PurificationFlexGroup extends FlexItemGroup {
         Theme.CLICK_INFO.asTitle("Regen 3", Purification.REGEN_3)
     );
 
-    private static final ItemStack MOBS_1_STACK = new CustomItemStack(
+    private static final ItemStack MOBS_1_STACK = CustomItemStack.create(
         Material.SPAWNER,
         Theme.MAIN + "Mob Spawning 1",
         Theme.PASSIVE.apply("With a high enough purification"),
@@ -96,7 +96,7 @@ public class PurificationFlexGroup extends FlexItemGroup {
         Theme.CLICK_INFO.asTitle("Wither Skeleton", Purification.SWAP_WITHER_SKELETON)
     );
 
-    private static final ItemStack MOBS_2_STACK = new CustomItemStack(
+    private static final ItemStack MOBS_2_STACK = CustomItemStack.create(
         Material.SPAWNER,
         Theme.MAIN + "Mob Spawning 2",
         Theme.PASSIVE.apply("With a high enough purification"),
@@ -114,7 +114,7 @@ public class PurificationFlexGroup extends FlexItemGroup {
         Theme.CLICK_INFO.asTitle("Wandering Piglin", Purification.WANDERING_PIGLIN)
     );
 
-    private static final ItemStack PIGLIN_STACK = new CustomItemStack(
+    private static final ItemStack PIGLIN_STACK = CustomItemStack.create(
         Material.PIGLIN_SPAWN_EGG,
         Theme.MAIN + "Friendly Mobs",
         Theme.PASSIVE.apply("With a high enough purification"),
@@ -127,7 +127,7 @@ public class PurificationFlexGroup extends FlexItemGroup {
         Theme.CLICK_INFO.asTitle("Hoglins", Purification.FRIENDLY_HOGLINS)
     );
 
-    private static final ItemStack BARTERING_STACK = new CustomItemStack(
+    private static final ItemStack BARTERING_STACK = CustomItemStack.create(
         Material.GOLD_INGOT,
         Theme.MAIN + "Better-Barter",
         Theme.PASSIVE.apply("As your purification value"),
@@ -138,7 +138,7 @@ public class PurificationFlexGroup extends FlexItemGroup {
         Theme.CLICK_INFO.asTitle("Double Chance: ", "(Purification Value / " + Purification.FRIENDLY_PIGLINS + ") * 5%")
     );
 
-    private static final ItemStack ENDER_CAKE = new CustomItemStack(
+    private static final ItemStack ENDER_CAKE = CustomItemStack.create(
         Material.CAKE,
         Theme.MAIN + "To the End!",
         Theme.PASSIVE.apply("Using materials gathered from your"),

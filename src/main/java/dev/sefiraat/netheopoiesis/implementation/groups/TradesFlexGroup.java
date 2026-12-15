@@ -5,7 +5,7 @@ import dev.sefiraat.netheopoiesis.api.plant.netheos.Trade;
 import dev.sefiraat.netheopoiesis.implementation.Groups;
 import dev.sefiraat.netheopoiesis.utils.StatisticUtils;
 import dev.sefiraat.netheopoiesis.utils.Theme;
-import io.github.bakedlibs.dough.items.CustomItemStack;
+import io.github.thebusybiscuit.slimefun4.libraries.dough.items.CustomItemStack;
 import io.github.thebusybiscuit.slimefun4.api.items.groups.FlexItemGroup;
 import io.github.thebusybiscuit.slimefun4.api.player.PlayerProfile;
 import io.github.thebusybiscuit.slimefun4.core.guide.SlimefunGuide;
@@ -50,17 +50,17 @@ public class TradesFlexGroup extends FlexItemGroup {
 
     private static final int[] HELD_SLOTS = new int[]{19, 28, 37, 25, 34, 43};
 
-    private static final ItemStack TRADE_ITEM_INFO = new CustomItemStack(
+    private static final ItemStack TRADE_ITEM_INFO = CustomItemStack.create(
         Material.LIGHT_BLUE_STAINED_GLASS_PANE,
         Theme.PASSIVE + "The Item Given to the Trader"
     );
 
-    private static final ItemStack DROPPED_ITEM_INFO = new CustomItemStack(
+    private static final ItemStack DROPPED_ITEM_INFO = CustomItemStack.create(
         Material.LIGHT_BLUE_STAINED_GLASS_PANE,
         Theme.PASSIVE + "The Item you receive"
     );
 
-    private static final ItemStack HELD_SLOT = new CustomItemStack(
+    private static final ItemStack HELD_SLOT = CustomItemStack.create(
         Material.BLACK_STAINED_GLASS_PANE,
         " "
     );
